@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-07T20:23:25.552Z",
-  "productCount": 1516,
-  "rawCount": 7699,
+  "lastRun": "2026-12-08T19:12:41.694Z",
+  "productCount": 1524,
+  "rawCount": 7714,
   "categories": {
-    "ammunition": 774,
+    "ammunition": 782,
     "magazines": 300,
-    "rifles": 43,
-    "handguns": 195,
-    "optics": 114,
-    "ar-parts": 70,
+    "rifles": 44,
+    "handguns": 193,
+    "optics": 116,
+    "ar-parts": 69,
     "cleaning": 20
   },
   "files": [
