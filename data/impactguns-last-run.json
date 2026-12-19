@@ -1,23 +1,21 @@
 {
-  "lastRun": "2026-12-14T00:30:21.976Z",
-  "productCount": 4069,
-  "rawCount": 6213,
-  "htmlPriced": 3045,
-  "apiEnriched": 3168,
+  "lastRun": "2026-12-19T14:33:14.523Z",
+  "productCount": 3235,
+  "rawCount": 5115,
+  "htmlPriced": 2995,
+  "apiEnriched": 2120,
   "staticUpdated": 0,
   "categories": {
-    "handguns": 900,
     "rifles": 1300,
     "shotguns": 450,
-    "ammunition": 284,
-    "optics": 440,
+    "ammunition": 291,
+    "optics": 500,
     "holsters": 300,
     "magazines": 300,
-    "cleaning": 61,
-    "gun-safes": 34
+    "cleaning": 59,
+    "gun-safes": 35
   },
   "files": [
-    "impactguns-handguns.json",
     "impactguns-rifles.json",
     "impactguns-shotguns.json",
     "impactguns-ammunition.json",
