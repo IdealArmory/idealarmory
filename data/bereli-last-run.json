@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-24T14:32:26.706Z",
-  "productCount": 1532,
-  "rawCount": 7668,
+  "lastRun": "2026-12-25T14:26:04.713Z",
+  "productCount": 1527,
+  "rawCount": 7613,
   "categories": {
-    "ammunition": 786,
+    "ammunition": 785,
     "magazines": 300,
-    "handguns": 195,
+    "handguns": 193,
     "rifles": 41,
     "optics": 120,
-    "ar-parts": 72,
-    "cleaning": 18
+    "ar-parts": 71,
+    "cleaning": 17
   },
   "files": [
     "bereli-ammunition.json",
