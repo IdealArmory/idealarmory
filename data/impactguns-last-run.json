@@ -1,11 +1,12 @@
 {
-  "lastRun": "2026-12-30T16:11:00.681Z",
-  "productCount": 1146,
-  "rawCount": 1798,
-  "htmlPriced": 997,
-  "apiEnriched": 801,
+  "lastRun": "2026-12-31T16:27:24.248Z",
+  "productCount": 1153,
+  "rawCount": 1805,
+  "htmlPriced": 993,
+  "apiEnriched": 812,
   "staticUpdated": 0,
   "categories": {
+    "handguns": 7,
     "rifles": 1,
     "shotguns": 450,
     "holsters": 300,
@@ -14,6 +15,7 @@
     "gun-safes": 35
   },
   "files": [
+    "impactguns-handguns.json",
     "impactguns-rifles.json",
     "impactguns-shotguns.json",
     "impactguns-holsters.json",
